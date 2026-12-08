@@ -147,7 +147,7 @@ async function downloadPDF() {
     let h = w / ratio;
     if (h > pageH - 10) { h = pageH - 10; w = h * ratio; }
 
-    pdf.addImage(imgData, 'PNG', (pageW - w) / 2, 5, w, h);
+    pdf.addImage(imgData, 'JPEG', (pageW - w) / 2, 5, w, h);
 
     const project = document.getElementById('project')?.value || '見積書';
     pdf.save(`${project}_見積書.pdf`);
